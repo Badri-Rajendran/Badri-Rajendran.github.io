@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Badri Rajendran — Full-Stack Software Engineer · GenAI: Agents, RAG &amp; Evals</title>
-<meta name="description" content="Badri Rajendran is a full-stack software engineer in the San Francisco Bay Area with 4+ years building end-to-end web, mobile, and backend systems — currently a GenAI Engineer Intern at Presenter Prep working on LLM agents, RAG, and evals." />
+<meta name="description" content="Badri Rajendran is a full-stack software engineer in the San Francisco Bay Area with 4+ years building end-to-end web, mobile, and backend systems — currently a Software Engineer at Zero State building AI features, RAG pipelines, and LLM fine-tuning." />
 <meta name="author" content="Badri Rajendran" />
 <link rel="canonical" href="https://badri-rajendran.github.io/" />
 <meta property="og:title" content="Badri Rajendran — Full-Stack Software Engineer · GenAI: Agents, RAG & Evals" />
@@ -28,7 +28,7 @@
   "@type": "Person",
   "name": "Badri Rajendran",
   "jobTitle": "Full-Stack Software Engineer",
-  "description": "Full-stack software engineer with 4+ years building end-to-end systems; currently a GenAI Engineer Intern at Presenter Prep working on LLM agents, RAG, and evals.",
+  "description": "Full-stack software engineer with 4+ years building end-to-end systems; currently a Software Engineer at Zero State building AI features, RAG pipelines, and LLM fine-tuning.",
   "url": "https://badri-rajendran.github.io/",
   "email": "mailto:badriathindran@gmail.com",
   "address": { "@type": "PostalAddress", "addressRegion": "CA", "addressCountry": "US" },
@@ -511,7 +511,7 @@ section{ position:relative; scroll-margin-top:90px; }
         </a>
       </div>
       <div class="hero__stats">
-        <div class="stat"><div class="v">Now</div><div class="k">GenAI Engineer Intern<br>@ Presenter Prep</div></div>
+        <div class="stat"><div class="v">Now</div><div class="k">Software Engineer<br>@ Zero State</div></div>
         <div class="stat"><div class="v">50%</div><div class="k">Faster doc parsing<br>with RAG</div></div>
         <div class="stat"><div class="v">30</div><div class="k">States with live plan<br>pricing (PolicyPal)</div></div>
         <div class="stat"><div class="v">99%+</div><div class="k">Uptime owned<br>in production</div></div>
@@ -530,7 +530,7 @@ section{ position:relative; scroll-margin-top:90px; }
         <div class="about__copy">
           <p class="reveal">I'm Badri — a full-stack software engineer in the San Francisco Bay Area, with <strong>4+ years</strong> building end-to-end web, mobile, and backend systems in Java, Python, and TypeScript. Recently I've been pulling generative AI out of the demo phase and into production: <span class="hl">multi-agent orchestration, retrieval-augmented generation, LLM evals, and MCP servers</span>, wired into customer-facing products and held to real reliability bars.</p>
           <p class="reveal d1">I care about the unglamorous parts — observability, cost tracking, test coverage, on-call — because that's the line between an AI feature that demos well and one people can lean on. I think in systems first: map the structure, stress-test it, then ship.</p>
-          <p class="reveal d2">Today I'm a <strong>GenAI Engineer Intern at Presenter Prep</strong> in Mountain View, building LLM-as-Judge evals and a retrieval-grounded chatbot on a React/TypeScript and serverless Cloudflare stack. I hold an <strong>M.S. in Computer Science</strong> from Stevens Institute of Technology, and I'm open to Software Engineer, Full-Stack, and GenAI Engineer roles — teams building ambitious products where engineering rigor still matters.</p>
+          <p class="reveal d2">Today I'm a <strong>Software Engineer at Zero State</strong> in Santa Clara, building AI features end to end — RAG on Databricks Vector Search, LoRA fine-tuning, and on-prem model serving — alongside full-stack React/TypeScript and Django apps on AWS. I hold an <strong>M.S. in Computer Science</strong> from Stevens Institute of Technology, and I'm open to Software Engineer, Full-Stack, and GenAI Engineer roles — teams building ambitious products where engineering rigor still matters.</p>
         </div>
       </div>
       <div class="about__grid" style="margin-top:clamp(36px,5vw,60px);">
@@ -558,7 +558,7 @@ section{ position:relative; scroll-margin-top:90px; }
       <div class="exp__head">
         <p class="eyebrow reveal"><span class="ln"></span><span class="num">02</span> execution_trace</p>
         <h2 class="section-title reveal">Where I've <em>shipped</em>.</h2>
-        <p class="lead reveal d1">Five engineering teams across two continents — each a node the trace runs through, most recent first.</p>
+        <p class="lead reveal d1">Six engineering teams across two continents — each a node the trace runs through, most recent first.</p>
       </div>
       <div class="exp__list" id="expList"><!-- rendered from DATA.experience --></div>
     </div>
@@ -708,12 +708,23 @@ section{ position:relative; scroll-margin-top:90px; }
        { company, title, location, period, bullets:[ "html", ... ] }   */
     experience: [
       {
+        company: 'Zero State', title: 'Software Engineer',
+        location: 'Santa Clara, CA', period: 'Nov 2026 — Present',
+        bullets: [
+          "Design, build, and evaluate <b>AI features</b> end to end — tool-calling assistants, retrieval pipelines, model evaluation suites, and safety guardrails.",
+          "Build full-stack web apps with <b>React/TypeScript</b> frontends, <b>Python/Django</b> and <b>Node.js</b> APIs, and PostgreSQL on AWS RDS, deployed with CloudFormation and CDK through CI pipelines.",
+          "Build <b>Databricks</b> ETL pipelines in PySpark and Spark SQL into Delta Lake, migrating PostgreSQL and S3 file data.",
+          "Fine-tune open-source LLMs with <b>LoRA/QLoRA</b> (PyTorch, Hugging Face) on Databricks, with MLflow-tracked checkpoints.",
+          "Serve local AI on on-prem GPU machines through <b>vLLM</b> and quantized GGUF builds on <b>llama.cpp</b>, and build RAG on Databricks Vector Search."
+        ]
+      },
+      {
         company: 'Presenter Prep', title: 'GenAI Engineer Intern',
-        location: 'Mountain View, CA', period: 'July 2026 — Present',
+        location: 'Mountain View, CA', period: 'July 2026 — Oct 2026',
         bullets: [
           "Built an <b>LLM-as-Judge</b> eval harness that rates <b>Gemini 2.5 Flash</b> native-audio responses, making output quality measurable instead of anecdotal.",
-          "Engineering an end-to-end <b>RAG chatbot</b> — document retrieval, context assembly, and tool calling — so answers stay grounded in real source material.",
-          "Shipping full-stack features across a <b>React/TypeScript</b> frontend and a <b>serverless</b> backend deployed on <b>Cloudflare</b>."
+          "Engineered an end-to-end <b>RAG chatbot</b> — document retrieval, context assembly, and tool calling — so answers stay grounded in real source material.",
+          "Shipped full-stack features across a <b>React/TypeScript</b> frontend and a <b>serverless</b> backend deployed on <b>Cloudflare</b>."
         ]
       },
       {
@@ -722,14 +733,14 @@ section{ position:relative; scroll-margin-top:90px; }
         bullets: [
           "Shipped a <b>Claude-powered RAG pipeline</b> — chunking, embeddings, vector search — for automated document parsing, cutting processing time <span class='num'>~50%</span>.",
           "Instrumented <b>LLM serving</b> with latency tracing and per-request cost telemetry to surface bottlenecks and control spend.",
-          "Deployed GenAI features into a client-facing platform (React/TypeScript, Java/Spring Boot, Python/FastAPI), tuning API latency <span class='num'>~35%</span>.",
+          "Deployed GenAI features into a client-facing platform (React/TypeScript, Python/FastAPI), tuning API latency <span class='num'>~35%</span>.",
           "Owned production reliability — GitHub Actions CI/CD, Dockerized EKS, CloudWatch on-call — sustaining <span class='num'>99%+</span> uptime.",
           "Iterated <b>prompt engineering</b> and retrieval parameters against evals to improve RAG accuracy and reduce hallucinations."
         ]
       },
       {
         company: 'MarlnCorp', title: 'Software Developer Intern',
-        location: 'California, USA', period: 'Feb 2025 — June 2025',
+        location: 'Cupertino, CA', period: 'Feb 2025 — June 2025',
         bullets: [
           "Shipped a production <b>LMS web app</b> in React/TailwindCSS on tight agile cycles with responsive, mobile-first layouts.",
           "Architected a fault-tolerant AWS deployment (EC2, EKS) with auto-scaling and load balancing, cutting infra cost <span class='num'>~30%</span>.",
@@ -738,11 +749,11 @@ section{ position:relative; scroll-margin-top:90px; }
         ]
       },
       {
-        company: 'Wipro', title: 'Software Developer',
+        company: 'iNeuron.ai', title: 'Software Developer',
         location: 'Bengaluru, IN', period: 'Aug 2023 — July 2024',
         bullets: [
-          "Delivered <b>full-stack</b> features across React frontends and Python/Flask/Django backends, raising PyTest coverage <span class='num'>~10%</span>.",
-          "Built <b>Kotlin Android</b> and <b>React Native</b> apps on Flask/Django APIs — OAuth, batched jobs, templated PDF generation.",
+          "Delivered <b>full-stack</b> features across React frontends and Python/Django backends, raising PyTest coverage <span class='num'>~10%</span>.",
+          "Built hybrid <b>React Native</b> apps for Android and iOS on Django APIs — OAuth, scheduled batch jobs, templated PDF generation.",
           "Integrated <b>Razorpay</b> one-time and recurring subscription payments, with user-role and invitation management.",
           "Contributed end-to-end to the company website build, helping bring <span class='num'>200+</span> customers onboard.",
           "Added <b>Redis</b> caching to cut database load and page latency on high-traffic pages."
@@ -755,7 +766,6 @@ section{ position:relative; scroll-margin-top:90px; }
           "Built the <b>Zoho Expense–Payroll integration</b> in Java and Spring Boot, acquiring <span class='num'>100+</span> new Payroll customers.",
           "Led setup of the Continuous Integration system for the Zoho Books repository with GitLab CI/CD.",
           "Cut recurring production incidents <span class='num'>~30%</span> by root-causing abnormalities and coordinating timely fixes across teams.",
-          "Designed feature flags and rollout safeguards to deploy integration changes incrementally without disrupting customers.",
           "Tuned query execution and concurrency for high-load Payroll operations, improving throughput and reducing contention.",
           "Conducted <b>code reviews</b> and design discussions across Zoho Finance suite microservices, upholding code quality.",
           "Developed SQL integrity queries to monitor and fix database-related integrity issues across production datasets.",
@@ -847,13 +857,13 @@ section{ position:relative; scroll-margin-top:90px; }
        { group, icon, items:[...] }                                     */
     skills: [
       { group:'Generative AI', icon:'spark', items:[
-        'Claude API','Gemini API','OpenAI API','LangChain','LangGraph','RAG','Hybrid retrieval (BM25 + vector)','Cross-encoder reranking','Multi-agent orchestration',
-        'MCP servers','Embeddings &amp; vector search','sentence-transformers','LLM-as-Judge evals','Tool calling','Prompt engineering','Fine-tuning','Hugging Face'] },
+        'Claude API','Gemini API','OpenAI API','LangChain','LangGraph','LangFuse','RAG','Hybrid retrieval (BM25 + vector)','Cross-encoder reranking','Multi-agent orchestration',
+        'MCP servers','Embeddings &amp; vector search','sentence-transformers','LLM-as-Judge evals','Tool calling','Prompt engineering','Fine-tuning (LoRA · QLoRA)','Hugging Face','vLLM','llama.cpp'] },
       { group:'Languages', icon:'code', items:['Java','Python','TypeScript','JavaScript','Kotlin','SQL','HTML','CSS'] },
       { group:'Frameworks', icon:'layers', items:['React','Redux','Vue','Angular','Next.js','Vite','Node.js','Express','Spring Boot','FastAPI','Flask','Django','TailwindCSS','JUnit','PyTest','Selenium'] },
       { group:'Mobile', icon:'bolt', items:['Android (Kotlin)','React Native','Hybrid mobile apps','REST API integration'] },
-      { group:'Data &amp; ML', icon:'box', items:['Pandas','NumPy','SciPy','scikit-learn','XGBoost','PyTorch','TensorFlow','Transformers','Matplotlib','Seaborn'] },
-      { group:'Cloud · AWS · Azure', icon:'cloud', items:['EC2','Lambda','S3','RDS','EKS','ECS','Fargate','API Gateway','CloudFormation','CloudWatch','SQS','SNS','IAM','VPC','Secrets Manager','Azure Container Apps','Cloudflare','Serverless'] },
+      { group:'Data &amp; ML', icon:'box', items:['Pandas','NumPy','SciPy','scikit-learn','XGBoost','PyTorch','TensorFlow','Transformers','Matplotlib','Seaborn','Databricks','PySpark','Spark SQL','Delta Lake','MLflow'] },
+      { group:'Cloud · AWS · Azure', icon:'cloud', items:['EC2','Lambda','S3','RDS','EKS','ECS','ECR','Fargate','API Gateway','CloudFormation','CDK','CloudWatch','SQS','SNS','IAM','VPC','Secrets Manager','Azure Container Apps','Cloudflare','Serverless'] },
       { group:'Databases', icon:'db', items:['PostgreSQL','MySQL','MongoDB','DynamoDB','Redis','pgvector','SQLAlchemy','Alembic'] },
       { group:'DevOps &amp; Tools', icon:'gear', items:['Docker','Kubernetes','Helm','Terraform','Jenkins','Ansible','GitHub Actions','GitLab CI/CD','Prometheus','Grafana','Git','Maven','Gradle','Postman','Linux (Ubuntu · Debian)','Unix','macOS','Windows','Bash','SSH','cron','apt · npm · pip · uv'] },
       { group:'Architecture &amp; Integrations', icon:'shield', items:['Microservices','REST APIs','Distributed systems','Event-driven','System design','TDD','Agile / Scrum','OOP','OAuth / JWT','DSA','Stripe (Billing · Identity)','Plaid','Alpaca','Razorpay'] }
