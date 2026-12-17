@@ -7,8 +7,8 @@ MAX_MESSAGE_CHARS = 1_000   # per visitor message; see the role check in clean_m
 MAX_TOTAL_CHARS = 500_000
 # The only one of the three a real conversation meets, and sized against the other two:
 # the worst case this endpoint allows is a 1,000-character question and a reply capped at
-# MAX_OUTPUT_TOKENS (725 ≈ 2,900 characters), so 64 messages is ~124,800 characters — a
-# quarter of MAX_TOTAL_CHARS, an eighth of MAX_BODY_BYTES. Must equal MAX_HISTORY in
+# MAX_OUTPUT_TOKENS (1,500 ≈ 6,000 characters), so 64 messages is ~224,000 characters —
+# under half of MAX_TOTAL_CHARS, about a fifth of MAX_BODY_BYTES. Must equal MAX_HISTORY in
 # assets/badri-ai.js, or the client sends turns the server silently drops.
 MAX_MESSAGES = 64
 ALLOWED_ROLES = ("user", "assistant")

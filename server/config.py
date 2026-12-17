@@ -25,7 +25,7 @@ def load_settings() -> Settings:
         openai_api_key=env("OPENAI_API_KEY", ""),
         openai_model=env("OPENAI_MODEL", "gpt-6-luna"),
         reasoning_effort=env("REASONING_EFFORT", "medium"),
-        max_output_tokens=int(env("MAX_OUTPUT_TOKENS", "725")),
+        max_output_tokens=int(env("MAX_OUTPUT_TOKENS", "1500")),
         allowed_origins=tuple(
             origin.strip()
             for origin in env(
