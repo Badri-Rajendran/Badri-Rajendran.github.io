@@ -8,11 +8,21 @@ Full-Stack Software Engineer in the San Francisco Bay Area with 4+ years buildin
 - I care about the unglamorous parts of AI features: observability, cost tracking, test coverage and on-call. That's the line between an AI feature that demos well and one people can lean on.
 - I think in systems first: map the structure, stress-test it, then ship.
 - What I'm good at: designing agentic systems that stay reliable in production using LangChain and LangGraph; full product lifecycle ownership, from API and schema design through CI/CD, deployment and on-call; bridging classic backend engineering (Java/Spring, Python) with modern GenAI tooling.
-- Right now: I'm a GenAI Engineer Intern at Presenter Prep, I'm building PolicyPal, and I'm going deep on LLM evaluation and agent observability using LangFuse at scale.
+- Right now: I'm a Software Engineer at Zero State, I'm building PolicyPal, and I'm going deep on LLM evaluation and agent observability using LangFuse at scale.
 
 ## Experience (most recent first)
 
-### GenAI Engineer Intern, Presenter Prep (Mountain View, CA), July 2026 – Present
+### Software Engineer, Zero State (Santa Clara, CA), Nov 2026 – Present
+- Design, build, and evaluate AI features end to end, including tool-calling assistants, retrieval pipelines, model evaluation suites, and safety guardrails.
+- Build full-stack web applications with React and TypeScript frontends, Python/Django and Node.js APIs, and PostgreSQL on AWS RDS.
+- Deploy services on AWS with infrastructure as code (CloudFormation, CDK) across ECR, EC2, S3, Lambda, and SNS, shipped through CI pipelines.
+- Build ETL pipelines on Databricks in PySpark and Spark SQL, loading data into Delta Lake tables.
+- Migrate PostgreSQL data and S3 file data into Databricks.
+- Fine-tune open-source LLMs with LoRA and QLoRA in PyTorch and Hugging Face, running post-training on Databricks with MLflow tracking and stored model checkpoints.
+- Deploy local AI on on-prem GPU machines, serving models through vLLM and quantized GGUF builds on llama.cpp.
+- Build RAG pipelines on Databricks Vector Search for document retrieval and grounded answers.
+
+### GenAI Engineer Intern, Presenter Prep (Mountain View, CA), July 2026 – Oct 2026
 - Built an LLM-as-Judge eval harness that rates Gemini 2.5 Flash native-audio responses, plus evals for the mock-interview system prompts, making output quality measurable instead of anecdotal.
 - Built AI Interview Mode on the Gemini Live API (gemini-2.5-flash-native-audio): questions are read aloud and answered by voice, with a 10-second advance countdown that resets when the candidate resumes speaking, Done/Next to finish early, and a walk-away safeguard that ends the session after two silent questions.
 - Split interview scoring so the measurable half is reproducible: filler words, words-per-minute and pauses are computed in code, while PREP and STAR rubric scores come back as Gemini structured output — the same recording always produces the same numbers.
