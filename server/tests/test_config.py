@@ -9,8 +9,8 @@ def test_defaults_match_spec(monkeypatch):
     settings = load_settings()
 
     assert settings.openai_api_key == ""
-    assert settings.openai_model == "gpt-5-nano"
-    assert settings.reasoning_effort == "minimal"
+    assert settings.openai_model == "gpt-6-luna"
+    assert settings.reasoning_effort == "medium"
     assert settings.max_output_tokens == 725
     assert settings.allowed_origins == ("https://badri-rajendran.github.io", "http://localhost:8000")
     assert (settings.rate_per_minute, settings.rate_per_day, settings.global_per_day) == (8, 60, 1500)

@@ -75,10 +75,10 @@ def test_sends_the_configured_request(fake_client):
     list(llm.stream_reply(HISTORY))
 
     assert client.kwargs == {
-        "model": "gpt-5-nano",
+        "model": "gpt-6-luna",
         "instructions": SYSTEM_PROMPT,
         "input": HISTORY,
-        "reasoning": {"effort": "minimal"},
+        "reasoning": {"effort": "medium"},
         "text": {"verbosity": "low"},
         "max_output_tokens": 725,
         "store": False,

@@ -61,7 +61,7 @@ Add **"Badri's AI"**, a floating chat widget in the bottom-right corner of the p
 | Deploy | Manual (`gcloud`); steps kept privately |
 | Secret | `OPENAI_API_KEY` in GCP Secret Manager, mounted as an env var |
 | Knowledge | Full context in a server-side system prompt. No RAG. |
-| Model | `gpt-5-nano` (env `OPENAI_MODEL`), `REASONING_EFFORT=minimal` |
+| Model | `gpt-6-luna` (env `OPENAI_MODEL`), `REASONING_EFFORT=medium` |
 | Voice | First person as Badri, with a visible "AI version of Badri" disclosure |
 | Streaming | Yes. Server-sent events read with `fetch` + `ReadableStream` |
 | Widget files | `assets/badri-ai.css` and `assets/badri-ai.js`, vanilla, no deps |
@@ -84,7 +84,7 @@ Add **"Badri's AI"**, a floating chat widget in the bottom-right corner of the p
 ```
 GitHub Pages (static)                          GCP Cloud Run function "badri-ai"            OpenAI
 index.html + assets/badri-ai.{js,css}  ──POST {messages}──▶  CORS → validate → rate-limit  ──▶  Responses API
-                ◀─────────── SSE: delta … done | error ────  system prompt (knowledge/*.md)       gpt-5-nano, stream, store=false
+                ◀─────────── SSE: delta … done | error ────  system prompt (knowledge/*.md)       gpt-6-luna, stream, store=false
 ```
 
 ## 6. Backend (`/server`)
@@ -365,4 +365,4 @@ So the site and the bot state the same facts, `index.html` and `README.md` are u
 ## 10. Out of scope
 
 - **Résumé PDF:** Badri maintains `BadriRajendran_Resume.pdf` separately; this feature only links to it.
-- **Later if needed:** (GCP's service behaving like Cloudflare Turnstile) if bots show up; switching to a newer model such as `gpt-5.6-luna` through env vars (it needs `REASONING_EFFORT=none`); automatic deploys from GitHub Actions.
+- **Later if needed:** (GCP's service behaving like Cloudflare Turnstile) if bots show up; automatic deploys from GitHub Actions.
