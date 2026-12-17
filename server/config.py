@@ -23,8 +23,8 @@ def load_settings() -> Settings:
     env = os.environ.get
     return Settings(
         openai_api_key=env("OPENAI_API_KEY", ""),
-        openai_model=env("OPENAI_MODEL", "gpt-5-nano"),
-        reasoning_effort=env("REASONING_EFFORT", "minimal"),
+        openai_model=env("OPENAI_MODEL", "gpt-6-luna"),
+        reasoning_effort=env("REASONING_EFFORT", "medium"),
         max_output_tokens=int(env("MAX_OUTPUT_TOKENS", "725")),
         allowed_origins=tuple(
             origin.strip()
