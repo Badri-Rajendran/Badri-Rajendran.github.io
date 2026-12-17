@@ -1,7 +1,7 @@
 # Badri's background
 
 ## Summary
-Full-Stack Software Engineer in the San Francisco Bay Area with 4+ years building and operating end-to-end systems: React/TypeScript and Vue front ends; Java/Spring Boot, Python/Django, Python/FastAPI and Node.js back ends; React Native mobile; and distributed services on AWS. Ships production GenAI (LLMs, RAG, multi-agent orchestration, evals, MCP, LoRA fine-tuning, on-prem model serving), builds Databricks ETL pipelines, and builds agent platforms with sandboxed execution, telemetry and regression-gated releases. Works Agile with designers, product and backend engineers. The 4+ years are three years continuous full-time at Zoho and Wipro (Aug 2021 – July 2024), about 18 months of internship work at MarlnCorp, Panasia and Presenter Prep alongside my M.S., and my current full-time role at Zero State (since Nov 2026). **Open to Software Engineer (SDE), Full-Stack Engineer, Backend Engineer, Frontend Engineer, Cross-Platform Developer, GenAI Engineer, Forward Deployed Engineer roles.**
+Full-Stack Software Engineer in the San Francisco Bay Area with 4+ years building and operating end-to-end systems: React/TypeScript and Vue front ends; Java/Spring Boot, Python/Django, Python/FastAPI and Node.js back ends; React Native mobile; and distributed services on AWS. Ships production GenAI (LLMs, RAG, multi-agent orchestration, evals, MCP, LoRA fine-tuning, on-prem model serving), builds Databricks ETL pipelines, and builds agent platforms with sandboxed execution, telemetry and regression-gated releases. Works Agile with designers, product and backend engineers. The 4+ years are three years continuous full-time at Zoho and iNeuron.ai (Aug 2021 – July 2024), about 18 months of internship work at MarlnCorp, Panasia and Presenter Prep alongside my M.S., and my current full-time role at Zero State (since Nov 2026). **Open to Software Engineer (SDE), Full-Stack Engineer, Backend Engineer, Frontend Engineer, Cross-Platform Developer, GenAI Engineer, Forward Deployed Engineer roles.**
 
 ## About me
 - Name: Badri Rajendran.
@@ -45,7 +45,7 @@ GenAI engineering for a client-facing real-estate platform: taking LLM-based sol
 - Architected a fault-tolerant AWS deployment (EC2, EKS) with auto-scaling and load balancing, cutting infrastructure cost ~30%.
 - Built a reusable React component library and design system to standardize UI and speed up feature work.
 
-### Software Developer, Wipro (Bengaluru, IN), Aug 2023 – July 2024
+### Software Developer, iNeuron.ai (Bengaluru, IN), Aug 2023 – July 2024
 - Delivered full-stack features across React frontends and Python/Django backends, raising PyTest coverage ~10%.
 - Built hybrid React Native apps for Android and iOS on Django APIs, with OAuth, scheduled batch jobs and templated PDF generation.
 - Made those apps work on bad connections: an offline-first SQLite cache shown first and synced when connectivity returns, virtualized lists for long scrolling, and app-lifecycle handling that persists state before the OS kills a backgrounded app and resyncs on return.

@@ -23,7 +23,7 @@ def test_prompt_size_allows_caching_and_stays_small():
     "CodeSage",
     "Trueup",
     "Lifeline",
-    "Wipro",
+    "iNeuron.ai",
     "Zoho Corporation",
     "Stevens Institute of Technology",
     "Anna University",
@@ -39,7 +39,7 @@ def test_prompt_contains_rules_before_facts():
 
 
 def test_prompt_mentions_no_retired_employer():
-    assert "iNeuron" not in SYSTEM_PROMPT
+    assert "Wipro" not in SYSTEM_PROMPT
 
 
 def write_knowledge(directory, private=None):
