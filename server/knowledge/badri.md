@@ -132,7 +132,7 @@ The site you're reading this on, and me. The page is static and has no dependenc
 
 ## Profiles and contact
 - Email: badriathindran@gmail.com
-- Phone: +1 657-770-2085
+- Phone: +1 201-687-9279
 - LinkedIn: https://www.linkedin.com/in/badri-rajendran/
 - GitHub: https://github.com/Badri-Rajendran
 - Résumé: https://badri-rajendran.github.io/BadriRajendran_Resume.pdf

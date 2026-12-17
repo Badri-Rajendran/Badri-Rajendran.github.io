@@ -66,7 +66,7 @@ Add **"Badri's AI"**, a floating chat widget in the bottom-right corner of the p
 | Streaming | Yes. Server-sent events read with `fetch` + `ReadableStream` |
 | Widget files | `assets/badri-ai.css` and `assets/badri-ai.js`, vanilla, no deps |
 | Chat memory | In memory only; resets on every page reload |
-| Shareable contact | Email `badriathindran@gmail.com`, LinkedIn, GitHub, phone `+1 657-770-2085` |
+| Shareable contact | Email `badriathindran@gmail.com`, LinkedIn, GitHub, phone `+1 201-687-9279` |
 | Presenter Prep title | "GenAI Engineer Intern" (July 2026 – Present) |
 | Currently building | PolicyPal (hybrid-RAG insurance Q&A chatbot · Flask · React 19/Vite · PostgreSQL + pgvector · local Hugging Face embedding/reranker models · OpenAI generation · cited answers). CodeSage is a completed project (Mar 2026). |
 | Facts not on the site (relocation, start date, salary, hobbies) | Badri supplies them later in `server/knowledge/private.md`. Until then the bot points visitors to his email. |

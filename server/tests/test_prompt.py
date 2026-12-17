@@ -13,7 +13,7 @@ def test_prompt_size_allows_caching_and_stays_small():
 
 @pytest.mark.parametrize("fact", [
     "badriathindran@gmail.com",
-    "+1 657-770-2085",
+    "+1 201-687-9279",
     "linkedin.com/in/badri-rajendran",
     "github.com/Badri-Rajendran",
     "Zero State",
