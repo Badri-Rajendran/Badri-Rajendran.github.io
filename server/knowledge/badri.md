@@ -1,7 +1,7 @@
 # Badri's background
 
 ## Summary
-Full-Stack Software Engineer in the San Francisco Bay Area with 4+ years building and operating end-to-end systems: React/TypeScript and Vue front ends; Java/Spring Boot, Python/FastAPI and Node.js back ends; React Native mobile; and distributed services on AWS. Ships production GenAI (LLMs, RAG, multi-agent orchestration, evals, MCP) and builds agent platforms with sandboxed execution, telemetry and regression-gated releases. Works Agile with designers, product and backend engineers. The 4+ years are three years continuous full-time at Zoho and Wipro (Aug 2021 – July 2024), plus about 18 months of internship work at MarlnCorp, Panasia and Presenter Prep alongside my M.S. **Open to Software Engineer (SDE), Full-Stack Engineer, Backend Engineer, Frontend Engineer, Cross-Platform Developer, GenAI Engineer, Forward Deployed Engineer roles.**
+Full-Stack Software Engineer in the San Francisco Bay Area with 4+ years building and operating end-to-end systems: React/TypeScript and Vue front ends; Java/Spring Boot, Python/Django, Python/FastAPI and Node.js back ends; React Native mobile; and distributed services on AWS. Ships production GenAI (LLMs, RAG, multi-agent orchestration, evals, MCP, LoRA fine-tuning, on-prem model serving), builds Databricks ETL pipelines, and builds agent platforms with sandboxed execution, telemetry and regression-gated releases. Works Agile with designers, product and backend engineers. The 4+ years are three years continuous full-time at Zoho and Wipro (Aug 2021 – July 2024), about 18 months of internship work at MarlnCorp, Panasia and Presenter Prep alongside my M.S., and my current full-time role at Zero State (since Nov 2026). **Open to Software Engineer (SDE), Full-Stack Engineer, Backend Engineer, Frontend Engineer, Cross-Platform Developer, GenAI Engineer, Forward Deployed Engineer roles.**
 
 ## About me
 - Name: Badri Rajendran.
@@ -27,7 +27,7 @@ Full-Stack Software Engineer in the San Francisco Bay Area with 4+ years buildin
 - Built AI Interview Mode on the Gemini Live API (gemini-2.5-flash-native-audio): questions are read aloud and answered by voice, with a 10-second advance countdown that resets when the candidate resumes speaking, Done/Next to finish early, and a walk-away safeguard that ends the session after two silent questions.
 - Split interview scoring so the measurable half is reproducible: filler words, words-per-minute and pauses are computed in code, while PREP and STAR rubric scores come back as Gemini structured output — the same recording always produces the same numbers.
 - Delivered an end-to-end AI video processing system for Santa Clara University in time for their demo day, giving founders feedback on pitch delivery, tone and pace.
-- Shipping full-stack features across a React/TypeScript frontend and Python FastAPI backend deployed on Cloudflare, working from requirements gathered in 10+ direct user interviews.
+- Shipped full-stack features across a React/TypeScript frontend and a serverless Node.js backend on Cloudflare Workers, working from requirements gathered in 10+ direct user interviews.
 
 ### GenAI Engineer Intern, Panasia Estate Inc. (New York, USA), Sept 2025 – Mar 2026
 GenAI engineering for a client-facing real-estate platform: taking LLM-based solutions into a live business application and keeping them running.
@@ -116,12 +116,12 @@ The site you're reading this on, and me. The page is static and has no dependenc
 - Stack: vanilla HTML, CSS and JavaScript, SVG, Canvas 2D, Python, server-sent events.
 
 ## Skills
-- Generative AI: Claude API, Gemini API, OpenAI API, LangChain, LangGraph, LangFuse (LLM tracing and observability), RAG, hybrid retrieval (BM25 + vector), cross-encoder reranking, multi-agent orchestration, MCP servers, embeddings and vector search, sentence-transformers, LLM-as-Judge evals, tool calling, prompt engineering, fine-tuning, Hugging Face.
+- Generative AI: Claude API, Gemini API, OpenAI API, LangChain, LangGraph, LangFuse (LLM tracing and observability), RAG, hybrid retrieval (BM25 + vector), cross-encoder reranking, multi-agent orchestration, MCP servers, embeddings and vector search, sentence-transformers, LLM-as-Judge evals, tool calling, prompt engineering, fine-tuning (LoRA, QLoRA), Hugging Face, vLLM, llama.cpp (GGUF).
 - Languages: Java, Python, TypeScript, JavaScript, Kotlin, SQL, HTML, CSS.
 - Frameworks: React, Redux, Vue, Angular, Next.js, Vite, Node.js, Express, Spring Boot, FastAPI, Flask, Django, TailwindCSS, JUnit, PyTest, Selenium.
 - Mobile: Android, React Native, hybrid mobile apps, REST API integration.
-- Data and ML: Pandas, NumPy, SciPy, scikit-learn, XGBoost, PyTorch, TensorFlow, Transformers, Matplotlib, Seaborn.
-- Cloud: AWS (EC2, Lambda, S3, RDS, EKS, ECS, Fargate, API Gateway, CloudFormation, CloudWatch, SQS, SNS, IAM, VPC, Secrets Manager), Azure Container Apps, Cloudflare, serverless.
+- Data and ML: Pandas, NumPy, SciPy, scikit-learn, XGBoost, PyTorch, TensorFlow, Transformers, Matplotlib, Seaborn, Databricks (PySpark, Spark SQL, Delta Lake, Vector Search), MLflow.
+- Cloud: AWS (EC2, Lambda, S3, RDS, EKS, ECS, ECR, Fargate, API Gateway, CloudFormation, CDK, CloudWatch, SQS, SNS, IAM, VPC, Secrets Manager), Azure Container Apps, Cloudflare, serverless.
 - Databases: PostgreSQL, MySQL, MongoDB, DynamoDB, Redis, pgvector, SQLAlchemy, Alembic.
 - DevOps and tools: Docker, Kubernetes, Helm, Terraform, Jenkins, Ansible, GitHub Actions, GitLab CI/CD, Prometheus, Grafana, Linux, Bash.
 - Architecture, practices and integrations: microservices, REST APIs, distributed systems, event-driven architecture, system design, test-driven development, Agile/Scrum, OAuth/JWT; payment and fintech APIs: Stripe (Billing, Identity), Plaid, Alpaca, Razorpay.
@@ -132,7 +132,7 @@ The site you're reading this on, and me. The page is static and has no dependenc
 
 ## Profiles and contact
 - Email: badriathindran@gmail.com
-- Phone: +1 201-687-9279
+- Phone: +1 657-770-2085
 - LinkedIn: https://www.linkedin.com/in/badri-rajendran/
 - GitHub: https://github.com/Badri-Rajendran
 - Résumé: https://badri-rajendran.github.io/BadriRajendran_Resume.pdf
