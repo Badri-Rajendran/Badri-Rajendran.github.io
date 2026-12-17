@@ -26,6 +26,7 @@ Full-Stack Software Engineer in the San Francisco Bay Area with 4+ years buildin
 - Built an LLM-as-Judge eval harness that rates Gemini 2.5 Flash native-audio responses, plus evals for the mock-interview system prompts, making output quality measurable instead of anecdotal.
 - Built AI Interview Mode on the Gemini Live API (gemini-2.5-flash-native-audio): questions are read aloud and answered by voice, with a 10-second advance countdown that resets when the candidate resumes speaking, Done/Next to finish early, and a walk-away safeguard that ends the session after two silent questions.
 - Split interview scoring so the measurable half is reproducible: filler words, words-per-minute and pauses are computed in code, while PREP and STAR rubric scores come back as Gemini structured output — the same recording always produces the same numbers.
+- Engineered an end-to-end RAG chatbot (document retrieval, context assembly and tool calling) that keeps answers grounded in source material and lets users start a mock interview, presentation or recording by conversation.
 - Delivered an end-to-end AI video processing system for Santa Clara University in time for their demo day, giving founders feedback on pitch delivery, tone and pace.
 - Shipped full-stack features across a React/TypeScript frontend and a serverless Node.js backend on Cloudflare Workers, working from requirements gathered in 10+ direct user interviews.
 
@@ -38,7 +39,7 @@ GenAI engineering for a client-facing real-estate platform: taking LLM-based sol
 - Iterated prompt engineering and retrieval parameters against evals to improve RAG accuracy and reduce hallucinations.
 
 ### Software Developer Intern, MarlnCorp (Cupertino, CA), Feb 2025 – June 2025
-- Led a team of 5 to ship a production LMS end to end, demoing v1 to enterprise clients in the UAE and Saudi Arabia.
+- Led a team of 5 to ship a production LMS end to end, demoing v1 to enterprise clients in the UAE and Saudi Arabia. Frontend repo: https://github.com/MarlnCorp-ai/LMS-React-App
 - Shipped the LMS front end in React/TailwindCSS on one-week agile cycles with responsive, mobile-first layouts built from UI/UX designs.
 - Built Java/Spring Boot REST API services on PostgreSQL with JWT auth and role-based access control, powering that front end.
 - Tuned transaction isolation to cut lock contention on the database.
@@ -104,6 +105,10 @@ A regulated retail-investing platform (USD, US-listed equities and bonds). Custo
 A hackathon project that uses Jac's graph-native AI to verify crisis reports, predict cascading failures and recommend emergency resource allocation in real time. It models disasters as graphs of people, locations, infrastructure, resources and events.
 - My role: the frontend, including the Cytoscape graph dashboard, the demo engine and the landing page, on a three-person team.
 - Stack: Jac, FastAPI, MongoDB, Next.js + React, Python, TypeScript. Team repo: https://github.com/amirkhabaza/JacHacks2026
+
+### Autonomous-SRE: https://github.com/Badri-Rajendran/Autonomous-SRE
+A self-healing incident agent built to cut MTTR and on-call burnout. It detects errors, researches root causes across the codebase and the web, generates patches, and asks a human for deployment sign-off by voice call (human-in-the-loop).
+- Stack: Gemini, Bland AI (voice), Aerospike, Airbyte, JavaScript.
 
 ### NYC Real Estate Intelligence (May 2026): https://github.com/Badri-Rajendran/NYC-Real-Estate-Intelligence
 An end-to-end ML pipeline that classifies NYC properties as undervalued, fair or overvalued using five public civic APIs, including Census, NYPD, NYC DOE and Walk Score. Includes an XGBoost feature-engineering pipeline, a hybrid recommender, and a Claude conversational agent for natural-language queries. Stack: Python, scikit-learn, XGBoost, SoQL, Claude.
