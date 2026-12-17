@@ -80,7 +80,7 @@ def test_sends_the_configured_request(fake_client):
         "input": HISTORY,
         "reasoning": {"effort": "medium"},
         "text": {"verbosity": "low"},
-        "max_output_tokens": 725,
+        "max_output_tokens": 1500,
         "store": False,
         "stream": True,
     }

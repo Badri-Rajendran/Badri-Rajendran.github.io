@@ -438,18 +438,28 @@
 
   function renderRich(node, text) {
     node.textContent = '';
-    var last = 0, m;
-    TOKEN.lastIndex = 0;
-    while ((m = TOKEN.exec(text))) {
+    appendRich(node, text);
+  }
+
+  // Each call gets its own regex: bold text is rendered with appendRich too (the model writes
+  // **[PolicyPal](https://…)**), and a nested exec on the shared TOKEN would reset lastIndex
+  // under the outer loop.
+  function appendRich(node, text) {
+    var re = new RegExp(TOKEN.source, 'g'), last = 0, m;
+    while ((m = re.exec(text))) {
       if (m.index > last) node.appendChild(document.createTextNode(text.slice(last, m.index)));
       node.appendChild(tokenNode(m));
-      last = TOKEN.lastIndex;
+      last = re.lastIndex;
     }
     if (last < text.length) node.appendChild(document.createTextNode(text.slice(last)));
   }
 
   function tokenNode(m) {
-    if (m[1]) return h('strong', { text: m[1] });
+    if (m[1]) {
+      var strong = h('strong');
+      appendRich(strong, m[1]);   // bold can wrap a link, an email or a phone number
+      return strong;
+    }
     if (m[2]) return link(m[2], m[3]);
     if (m[4]) return link(m[4], m[4]);
     if (m[5]) return link(m[5], 'mailto:' + m[5]);
